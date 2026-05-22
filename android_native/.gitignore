@@ -1,0 +1,94 @@
+# ==============================
+# OmniVoice Android - GitIgnore
+# ==============================
+
+# ── Gradle ──
+.gradle/
+**/.gradle/
+gradle-app.setting
+
+# ── Build outputs ──
+build/
+**/build/
+**/outputs/
+**/logs/
+
+# ── Local properties (SDK path, secrets) ──
+local.properties
+
+# ── IDE ──
+.idea/
+**/.idea/
+*.iml
+**/*.iml
+*.iws
+*.ipr
+*.iws
+.vscode/
+*.swp
+*.swo
+
+# ── OS ──
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ── APK / AAB (binary artifacts) ──
+*.apk
+*.ap_
+*.dex
+*.crx
+*.aab
+
+# ── Native / NDK ──
+.externalNativeBuild/
+.cxx/
+**/obj/
+**/libs/**/arm64-v8a/
+**/libs/**/armeabi-v7a/
+**/libs/**/x86/
+**/libs/**/x86_64/
+
+# ── Logs ──
+*.log
+**/log/
+
+# ── Keystore / signing (NEVER commit keys) ──
+*.jks
+*.keystore
+*.p12
+*.pfx
+signingConfigs/
+
+# ── Large model files (keep out of git, download at build time) ──
+# Kokoro TTS model weights (~200MB)
+app/src/main/assets/sherpa-onnx/
+app/src/main/assets/omniVoice/
+
+# ── Test reports ──
+**/test-results/
+**/test-reports/
+
+# ── WorkBuddy workspace data (optional: commit templates, ignore runtime state) ──
+.workbuddy/memory/
+.workbuddy/logs/
+.workbuddy/sandbox/
+
+# ── Kotlin/Java compiled ──
+*.class
+*.jar
+*.war
+*.ear
+kotlin-build/
+
+# ── Profiling ──
+*.hprof
+*.trace
+
+# ── Firebase / Google Services (keep .json if you want, ignore if sensitive) ──
+# google-services.json   # uncomment if you don't want to commit it
+# GoogleService-Info.plist

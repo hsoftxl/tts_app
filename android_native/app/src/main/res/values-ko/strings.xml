@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">OmniVoice</string>
+    
+    <!-- 일반 -->
+    <string name="ok">확인</string>
+    <string name="cancel">취소</string>
+    <string name="use">사용</string>
+    <string name="create">생성</string>
+    <string name="play">재생</string>
+    <string name="add">추가</string>
+    
+    <!-- 홈 -->
+    <string name="enter_text">합성할 텍스트 입력</string>
+    <string name="synthesize">합성</string>
+    <string name="stop">중지</string>
+    <string name="voice_settings">음성 설정</string>
+    <string name="speech_rate">말하기 속도</string>
+    <string name="pitch">피치</string>
+    <string name="recent_history">최근 기록</string>
+    
+    <!-- 상태 -->
+    <string name="ready">준비됨</string>
+    <string name="loading">초기화 중…</string>
+    <string name="synthesizing">합성 중…</string>
+    <string name="playing">재생 중…</string>
+    <string name="completed">완료</string>
+    <string name="stopped">중지됨</string>
+    <string name="initialization_failed">초기화 실패</string>
+    <string name="synthesis_failed">합성 실패</string>
+    
+    <!-- 네비게이션 -->
+    <string name="home">홈</string>
+    <string name="history">기록</string>
+    <string name="templates">템플릿</string>
+    <string name="audiobooks">오디오북</string>
+    <string name="settings">설정</string>
+    <string name="ssml_editor">SSML 편집기</string>
+    <string name="scheduled_tasks">예정된 작업</string>
+    
+    <!-- 빠른 작업 -->
+    <string name="quick_actions">빠른 작업</string>
+    
+    <!-- 기록 -->
+    <string name="no_history">기록 없음</string>
+    <string name="no_history_desc">음성 합성을 사용하면 여기에 기록이 표시됩니다</string>
+    <string name="clear_history">기록 지우기</string>
+    <string name="chapters">장</string>
+    
+    <!-- 템플릿 -->
+    <string name="no_templates">템플릿 없음</string>
+    <string name="templates_desc">템플릿이 여기에 표시됩니다</string>
+    <string name="greeting_morning">아침 인사</string>
+    <string name="meeting_start">회의 시작</string>
+    <string name="thank_you">감사합니다</string>
+    <string name="goodbye">안녕히 가세요</string>
+    <string name="birthday">생일 축하해요</string>
+    
+    <!-- 오디오북 -->
+    <string name="no_audiobooks">오디오북 없음</string>
+    <string name="no_audiobooks_desc">추가 버튼을 탭하여 첫 번째 오디오북을 만들어보세요</string>
+    <string name="book_title">제목</string>
+    <string name="book_content">내용 (빈 줄로 장을 구분하세요)</string>
+    <string name="create_audiobook">오디오북 만들기</string>
+    
+    <!-- 예정된 작업 -->
+    <string name="scheduled_title">예정된 작업</string>
+    <string name="scheduled_desc">예정된 작업 기능은 개발 중입니다! 기대해 주세요!</string>
+    
+    <!-- SSML 편집기 -->
+    <string name="ssml_hint">SSML 또는 일반 텍스트 입력</string>
+    <string name="ssml_tip">이 앱은 현재 Android 시스템 TTS 엔진을 사용하고 있습니다. SSML 태그를 완전히 지원하지 않을 수 있습니다. 일반 텍스트를 입력하여 합성할 수 있습니다.</string>
+    
+    <!-- 설정 -->
+    <string name="about">정보</string>
+    <string name="version">버전</string>
+    <string name="description">설명</string>
+    <string name="tts_info">Android 시스템 TTS 엔진</string>
+    <string name="language">언어</string>
+    <string name="select_language">언어 선택</string>
+    
+    <!-- 오류 -->
+    <string name="error_occurred">오류가 발생했습니다</string>
+    <string name="unknown_error">알 수 없는 오류</string>
+</resources>

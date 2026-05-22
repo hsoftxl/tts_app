@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">OmniVoice</string>
+    
+    <!-- 通用 -->
+    <string name="ok">确定</string>
+    <string name="cancel">取消</string>
+    <string name="use">使用</string>
+    <string name="create">创建</string>
+    <string name="play">播放</string>
+    <string name="add">添加</string>
+    
+    <!-- 首页 -->
+    <string name="enter_text">输入要合成的文本</string>
+    <string name="synthesize">合成</string>
+    <string name="stop">停止</string>
+    <string name="voice_settings">语音设置</string>
+    <string name="speech_rate">语速</string>
+    <string name="pitch">音调</string>
+    <string name="recent_history">最近合成</string>
+    
+    <!-- 状态 -->
+    <string name="ready">就绪</string>
+    <string name="loading">初始化中…</string>
+    <string name="synthesizing">合成中…</string>
+    <string name="playing">播放中…</string>
+    <string name="completed">完成</string>
+    <string name="stopped">已停止</string>
+    <string name="initialization_failed">初始化失败</string>
+    <string name="synthesis_failed">合成失败</string>
+    
+    <!-- 导航 -->
+    <string name="home">首页</string>
+    <string name="history">历史记录</string>
+    <string name="templates">模板</string>
+    <string name="audiobooks">有声书</string>
+    <string name="settings">设置</string>
+    <string name="ssml_editor">SSML 编辑器</string>
+    <string name="scheduled_tasks">定时任务</string>
+    
+    <!-- 快捷操作 -->
+    <string name="quick_actions">快捷操作</string>
+    
+    <!-- 历史记录 -->
+    <string name="no_history">暂无历史记录</string>
+    <string name="no_history_desc">开始使用语音合成功能，历史记录会显示在这里</string>
+    <string name="clear_history">清空历史</string>
+    <string name="chapters">个章节</string>
+    
+    <!-- 模板 -->
+    <string name="no_templates">暂无模板</string>
+    <string name="templates_desc">模板会显示在这里</string>
+    <string name="greeting_morning">早上好问候</string>
+    <string name="meeting_start">会议开场</string>
+    <string name="thank_you">感谢语</string>
+    <string name="goodbye">道别语</string>
+    <string name="birthday">生日祝福</string>
+    
+    <!-- 有声书 -->
+    <string name="no_audiobooks">暂无有声书</string>
+    <string name="no_audiobooks_desc">点击右上角添加按钮，创建你的第一本有声书</string>
+    <string name="book_title">书名</string>
+    <string name="book_content">内容（用空行分隔章节）</string>
+    <string name="create_audiobook">创建有声书</string>
+    
+    <!-- 定时任务 -->
+    <string name="scheduled_title">定时任务</string>
+    <string name="scheduled_desc">定时任务功能开发中，敬请期待！</string>
+    
+    <!-- SSML 编辑器 -->
+    <string name="ssml_hint">输入 SSML 或普通文本</string>
+    <string name="ssml_tip">本应用当前使用 Android 系统 TTS 引擎，可能不完全支持 SSML 标签。你可以直接输入普通文本进行合成。</string>
+    
+    <!-- 设置 -->
+    <string name="about">关于</string>
+    <string name="version">版本</string>
+    <string name="description">说明</string>
+    <string name="tts_info">Android 系统 TTS 引擎</string>
+    <string name="language">语言</string>
+    <string name="select_language">选择语言</string>
+    
+    <!-- 模板分类 -->
+    <string name="category_general">通用</string>
+    <string name="category_greeting">问候</string>
+    <string name="category_announcement">公告</string>
+    <string name="category_custom">自定义</string>
+
+    <!-- 错误 -->
+    <string name="error_occurred">出错了</string>
+    <string name="unknown_error">未知错误</string>
+</resources>

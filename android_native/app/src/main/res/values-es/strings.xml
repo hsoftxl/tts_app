@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">OmniVoice</string>
+    
+    <!-- General -->
+    <string name="ok">Aceptar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="use">Usar</string>
+    <string name="create">Crear</string>
+    <string name="play">Reproducir</string>
+    <string name="add">Añadir</string>
+    
+    <!-- Home -->
+    <string name="enter_text">Ingrese texto para sintetizar</string>
+    <string name="synthesize">Sintetizar</string>
+    <string name="stop">Detener</string>
+    <string name="voice_settings">Configuración de voz</string>
+    <string name="speech_rate">Velocidad de habla</string>
+    <string name="pitch">Tono</string>
+    <string name="recent_history">Historial reciente</string>
+    
+    <!-- Status -->
+    <string name="ready">Listo</string>
+    <string name="loading">Inicializando…</string>
+    <string name="synthesizing">Sintetizando…</string>
+    <string name="playing">Reproduciendo…</string>
+    <string name="completed">Completado</string>
+    <string name="stopped">Detenido</string>
+    <string name="initialization_failed">Error de inicialización</string>
+    <string name="synthesis_failed">Error de síntesis</string>
+    
+    <!-- Navigation -->
+    <string name="home">Inicio</string>
+    <string name="history">Historial</string>
+    <string name="templates">Plantillas</string>
+    <string name="audiobooks">Audiolibros</string>
+    <string name="settings">Configuración</string>
+    <string name="ssml_editor">Editor SSML</string>
+    <string name="scheduled_tasks">Tareas programadas</string>
+    
+    <!-- Quick Actions -->
+    <string name="quick_actions">Acciones rápidas</string>
+    
+    <!-- History -->
+    <string name="no_history">Sin historial</string>
+    <string name="no_history_desc">Comienza a usar la síntesis de voz y tu historial aparecerá aquí</string>
+    <string name="clear_history">Limpiar historial</string>
+    <string name="chapters">capítulos</string>
+    
+    <!-- Templates -->
+    <string name="no_templates">Sin plantillas</string>
+    <string name="templates_desc">Las plantillas aparecerán aquí</string>
+    <string name="greeting_morning">Saludo matutino</string>
+    <string name="meeting_start">Inicio de reunión</string>
+    <string name="thank_you">Gracias</string>
+    <string name="goodbye">Despedida</string>
+    <string name="birthday">Feliz cumpleaños</string>
+    
+    <!-- Audiobooks -->
+    <string name="no_audiobooks">Sin audiolibros</string>
+    <string name="no_audiobooks_desc">Toca el botón de añadir para crear tu primer audiolibro</string>
+    <string name="book_title">Título</string>
+    <string name="book_content">Contenido (separar capítulos con líneas en blanco)</string>
+    <string name="create_audiobook">Crear audiolibro</string>
+    
+    <!-- Scheduled Tasks -->
+    <string name="scheduled_title">Tareas programadas</string>
+    <string name="scheduled_desc">La función de tareas programadas está en desarrollo, ¡estén atentos!</string>
+    
+    <!-- SSML Editor -->
+    <string name="ssml_hint">Ingrese SSML o texto plano</string>
+    <string name="ssml_tip">Esta aplicación actualmente usa el motor TTS del sistema Android, que puede no admitir completamente las etiquetas SSML. Puede ingresar texto plano para la síntesis.</string>
+    
+    <!-- Settings -->
+    <string name="about">Acerca de</string>
+    <string name="version">Versión</string>
+    <string name="description">Descripción</string>
+    <string name="tts_info">Motor TTS del sistema Android</string>
+    <string name="language">Idioma</string>
+    <string name="select_language">Seleccionar idioma</string>
+    
+    <!-- Errors -->
+    <string name="error_occurred">Ocurrió un error</string>
+    <string name="unknown_error">Error desconocido</string>
+</resources>

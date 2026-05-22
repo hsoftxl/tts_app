@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">OmniVoice</string>
+    
+    <!-- 一般 -->
+    <string name="ok">OK</string>
+    <string name="cancel">キャンセル</string>
+    <string name="use">使用する</string>
+    <string name="create">作成</string>
+    <string name="play">再生</string>
+    <string name="add">追加</string>
+    
+    <!-- ホーム -->
+    <string name="enter_text">合成するテキストを入力</string>
+    <string name="synthesize">合成</string>
+    <string name="stop">停止</string>
+    <string name="voice_settings">音声設定</string>
+    <string name="speech_rate">話す速度</string>
+    <string name="pitch">ピッチ</string>
+    <string name="recent_history">最近の履歴</string>
+    
+    <!-- 状態 -->
+    <string name="ready">準備完了</string>
+    <string name="loading">初期化中…</string>
+    <string name="synthesizing">合成中…</string>
+    <string name="playing">再生中…</string>
+    <string name="completed">完了</string>
+    <string name="stopped">停止済み</string>
+    <string name="initialization_failed">初期化に失敗</string>
+    <string name="synthesis_failed">合成に失敗</string>
+    
+    <!-- ナビゲーション -->
+    <string name="home">ホーム</string>
+    <string name="history">履歴</string>
+    <string name="templates">テンプレート</string>
+    <string name="audiobooks">オーディオブック</string>
+    <string name="settings">設定</string>
+    <string name="ssml_editor">SSML エディタ</string>
+    <string name="scheduled_tasks">予定タスク</string>
+    
+    <!-- クイックアクション -->
+    <string name="quick_actions">クイックアクション</string>
+    
+    <!-- 履歴 -->
+    <string name="no_history">履歴なし</string>
+    <string name="no_history_desc">音声合成を使用すると、ここに履歴が表示されます</string>
+    <string name="clear_history">履歴を消去</string>
+    <string name="chapters">章</string>
+    
+    <!-- テンプレート -->
+    <string name="no_templates">テンプレートなし</string>
+    <string name="templates_desc">テンプレートがここに表示されます</string>
+    <string name="greeting_morning">朝の挨拶</string>
+    <string name="meeting_start">ミーティング開始</string>
+    <string name="thank_you">ありがとう</string>
+    <string name="goodbye">さようなら</string>
+    <string name="birthday">お誕生日おめでとう</string>
+    
+    <!-- オーディオブック -->
+    <string name="no_audiobooks">オーディオブックなし</string>
+    <string name="no_audiobooks_desc">追加ボタンをタップして最初のオーディオブックを作成しましょう</string>
+    <string name="book_title">タイトル</string>
+    <string name="book_content">内容（空行で章を区切ります）</string>
+    <string name="create_audiobook">オーディオブックを作成</string>
+    
+    <!-- 予定タスク -->
+    <string name="scheduled_title">予定タスク</string>
+    <string name="scheduled_desc">予定タスク機能は開発中です！お楽しみに！</string>
+    
+    <!-- SSML エディタ -->
+    <string name="ssml_hint">SSML または通常のテキストを入力</string>
+    <string name="ssml_tip">このアプリは現在、Android システムの TTS エンジンを使用しています。SSML タグを完全にサポートしていない場合があります。通常のテキストを入力して合成できます。</string>
+    
+    <!-- 設定 -->
+    <string name="about">について</string>
+    <string name="version">バージョン</string>
+    <string name="description">説明</string>
+    <string name="tts_info">Android システム TTS エンジン</string>
+    <string name="language">言語</string>
+    <string name="select_language">言語を選択</string>
+    
+    <!-- エラー -->
+    <string name="error_occurred">エラーが発生</string>
+    <string name="unknown_error">不明なエラー</string>
+</resources>

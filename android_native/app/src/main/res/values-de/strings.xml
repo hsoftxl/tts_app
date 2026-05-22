@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">OmniVoice</string>
+    
+    <!-- Allgemein -->
+    <string name="ok">OK</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="use">Verwenden</string>
+    <string name="create">Erstellen</string>
+    <string name="play">Abspielen</string>
+    <string name="add">Hinzufügen</string>
+    
+    <!-- Startseite -->
+    <string name="enter_text">Text zum Synthetisieren eingeben</string>
+    <string name="synthesize">Synthetisieren</string>
+    <string name="stop">Stoppen</string>
+    <string name="voice_settings">Stimmeinstellungen</string>
+    <string name="speech_rate">Sprechgeschwindigkeit</string>
+    <string name="pitch">Tonhöhe</string>
+    <string name="recent_history">Letzter Verlauf</string>
+    
+    <!-- Status -->
+    <string name="ready">Bereit</string>
+    <string name="loading">Initialisierung…</string>
+    <string name="synthesizing">Synthetisierung…</string>
+    <string name="playing">Wiedergabe…</string>
+    <string name="completed">Abgeschlossen</string>
+    <string name="stopped">Gestoppt</string>
+    <string name="initialization_failed">Initialisierung fehlgeschlagen</string>
+    <string name="synthesis_failed">Synthetisierung fehlgeschlagen</string>
+    
+    <!-- Navigation -->
+    <string name="home">Start</string>
+    <string name="history">Verlauf</string>
+    <string name="templates">Vorlagen</string>
+    <string name="audiobooks">Hörbücher</string>
+    <string name="settings">Einstellungen</string>
+    <string name="ssml_editor">SSML-Editor</string>
+    <string name="scheduled_tasks">Geplante Aufgaben</string>
+    
+    <!-- Schnellaktionen -->
+    <string name="quick_actions">Schnellaktionen</string>
+    
+    <!-- Verlauf -->
+    <string name="no_history">Kein Verlauf</string>
+    <string name="no_history_desc">Beginnen Sie mit der Sprachsynthese und Ihr Verlauf wird hier angezeigt</string>
+    <string name="clear_history">Verlauf löschen</string>
+    <string name="chapters">Kapitel</string>
+    
+    <!-- Vorlagen -->
+    <string name="no_templates">Keine Vorlagen</string>
+    <string name="templates_desc">Vorlagen werden hier angezeigt</string>
+    <string name="greeting_morning">Morgengruß</string>
+    <string name="meeting_start">Besprechungsbeginn</string>
+    <string name="thank_you">Danke</string>
+    <string name="goodbye">Auf Wiedersehen</string>
+    <string name="birthday">Geburtstagswünsche</string>
+    
+    <!-- Hörbücher -->
+    <string name="no_audiobooks">Keine Hörbücher</string>
+    <string name="no_audiobooks_desc">Tippen Sie auf die Schaltfläche Hinzufügen, um Ihr erstes Hörbuch zu erstellen</string>
+    <string name="book_title">Titel</string>
+    <string name="book_content">Inhalt (Trennen Sie Kapitel mit Leerzeilen)</string>
+    <string name="create_audiobook">Hörbuch erstellen</string>
+    
+    <!-- Geplante Aufgaben -->
+    <string name="scheduled_title">Geplante Aufgaben</string>
+    <string name="scheduled_desc">Die Funktion für geplante Aufgaben wird entwickelt, bleiben Sie dran!</string>
+    
+    <!-- SSML-Editor -->
+    <string name="ssml_hint">SSML oder einfachen Text eingeben</string>
+    <string name="ssml_tip">Diese App verwendet derzeit das Android-System-TTS-Engine, das SSML-Tags möglicherweise nicht vollständig unterstützt. Sie können einfachen Text für die Synthese eingeben.</string>
+    
+    <!-- Einstellungen -->
+    <string name="about">Über</string>
+    <string name="version">Version</string>
+    <string name="description">Beschreibung</string>
+    <string name="tts_info">Android-System-TTS-Engine</string>
+    <string name="language">Sprache</string>
+    <string name="select_language">Sprache auswählen</string>
+    
+    <!-- Fehler -->
+    <string name="error_occurred">Ein Fehler ist aufgetreten</string>
+    <string name="unknown_error">Unbekannter Fehler</string>
+</resources>
